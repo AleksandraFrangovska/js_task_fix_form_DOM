@@ -1,0 +1,2 @@
+"use strict";var labelsMap={firstName:"First Name",lastName:"Last Name",email:"Email",password:"Password"},inputs=document.querySelectorAll("form input");inputs.forEach(function(e){var t=e.getAttribute("name");if(labelsMap[t]){var a=document.createElement("label");a.classList.add("field-label"),a.textContent=labelsMap[t],a.setAttribute("for",e.id),e.before(a),e.setAttribute("placeholder",labelsMap[t])}});
+//# sourceMappingURL=js_task_fix_form_DOM.8aa30a83.js.map
